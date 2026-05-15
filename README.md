@@ -1,4 +1,4 @@
-# pPushr
+# WaveMesh
 
 ## Problem
 All the big music streaming platforms use central client servers to host their songs. While this is a good approach, it has its cons, namely cost and infrastructure. Also, the servers have to constantly be scaled to match the user base.
